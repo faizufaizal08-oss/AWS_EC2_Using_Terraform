@@ -1,0 +1,16 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+.crash.log
+terraform.tfvars
+.terraform.lock.hcl
+
+# SSH keys
+*.pem
+
+# Node
+node_modules/
+
+# OS
+.DS_Store

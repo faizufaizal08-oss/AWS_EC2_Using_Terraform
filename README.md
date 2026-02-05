@@ -9,7 +9,7 @@ This project provisions an AWS EC2 instance using Terraform with a modular struc
 - Infrastructure is provisioned using Terraform (IaC)
 - Modular Terraform structure is used for better reusability
 - SSH key pair (`.pem`) is generated and managed by Terraform
-- EC2 instance runs Ubuntu
+- EC2 instance runs linux
 - Docker is installed using user_data
 - Strapi application is deployed as a Docker container
 
